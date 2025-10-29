@@ -1,0 +1,36 @@
+<html>
+	
+<head>
+	</head>
+	<body>
+		<h1>Welcome in JSP</h1>
+	
+		
+		<%!
+		  int a=10;
+		  int b=20;
+		  String name="deepika";
+		    
+		  public int doSum()
+		  {
+			
+			return a+b;
+		  }
+		 	
+		%>
+		
+		<%
+		  out.println(a);
+		  out.println("<br/>");
+		  out.println(name);
+		  out.println("<br/>");
+		  out.print(doSum());
+		%>
+		
+	  <h1>Sum is:<%= doSum() %> </h1>
+	  <h2>Name of Employee is:<%= name    %> </h2>
+		 
+		
+		<a href="http://www.google.com">Click
+		</body>
+</html>

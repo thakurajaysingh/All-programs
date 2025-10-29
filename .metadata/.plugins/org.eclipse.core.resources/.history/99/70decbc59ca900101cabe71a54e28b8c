@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans>
+<bean id="vh1" class="com.infobeans.Spring1.Byke">
+</bean>
+</beans>

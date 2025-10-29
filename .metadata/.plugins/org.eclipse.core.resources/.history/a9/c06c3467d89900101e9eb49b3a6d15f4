@@ -1,0 +1,5 @@
+import jakarta.servlet.GenericServlet;
+
+public class Second extends GenericServlet {
+
+}

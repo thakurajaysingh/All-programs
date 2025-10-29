@@ -1,0 +1,12 @@
+package com.infobeans.Layered1.service;
+
+import org.springframework.stereotype.Component;
+
+import com.infobeans.Layered1.dao.EmpDao;
+
+@Component
+public class EmpService {
+
+	
+	private EmpDao empdao;
+}

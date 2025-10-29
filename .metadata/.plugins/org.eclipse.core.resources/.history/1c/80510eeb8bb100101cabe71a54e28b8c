@@ -1,0 +1,10 @@
+package com.infobeans.finaldemo;
+
+import org.springframework.beans.factory.annotation.Autowired;
+
+public class Consumer {
+
+	
+	@Autowired
+	private VhicleService vhicleservice;
+}

@@ -1,0 +1,11 @@
+package com.infobeans.SpringDemo6;
+
+import org.springframework.stereotype.Component;
+
+@Component
+public class Employee {
+
+	
+	int id;
+	String name;
+}

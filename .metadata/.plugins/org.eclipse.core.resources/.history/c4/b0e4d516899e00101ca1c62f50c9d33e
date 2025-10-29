@@ -1,0 +1,10 @@
+<%@page import="java.util.Random" %>
+<html>
+	
+<head>
+	</head>
+	<body>
+		<h1>registration page</h1>
+		
+		</body>
+</html>

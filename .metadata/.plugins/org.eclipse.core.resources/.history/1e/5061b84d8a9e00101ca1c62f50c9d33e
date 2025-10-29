@@ -1,0 +1,22 @@
+<html>
+	
+
+<head>
+	</head>
+	
+	<body>
+		
+		<h1>Welcome in our World</h1>
+		
+		<%
+		
+		  String id=request.getParameter("id");
+		  String name=request.getParameter("name");
+		  String salary=request.getParameter("salary");
+		%>
+		
+		<h1 style="color:red">ID IS:<%=id%></h1>
+		Name is <%= name%>
+		Salary is <%=salary%>
+		</body>
+</html>

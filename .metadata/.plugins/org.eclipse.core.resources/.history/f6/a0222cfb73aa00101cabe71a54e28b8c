@@ -1,0 +1,5 @@
+package com.infobeans.SpringDemo;
+
+public interface Person {
+
+}

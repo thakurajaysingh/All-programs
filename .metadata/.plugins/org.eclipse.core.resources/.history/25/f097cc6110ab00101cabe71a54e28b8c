@@ -1,0 +1,12 @@
+package com.infobeans.SpringDemo5;
+
+public class Employee  implements Person{
+
+	@Override
+	public void hello() {
+		// TODO Auto-generated method stub
+		
+		System.out.println("hello from employee");
+	}
+
+}

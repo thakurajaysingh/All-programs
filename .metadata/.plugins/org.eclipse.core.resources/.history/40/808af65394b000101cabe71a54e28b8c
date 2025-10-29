@@ -1,0 +1,5 @@
+package com.infobeans.Layered1.dao;
+@Component
+public class EmpDao {
+
+}

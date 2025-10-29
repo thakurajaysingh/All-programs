@@ -1,0 +1,18 @@
+<%@page import="java.util.Random" %>
+<html>
+	
+<head>
+	</head>
+	<body>
+		<h2>Employee Management</h2>
+		    <form action="Register" method="post">
+		        ID <input type="text" name="id"><br><br>
+		        Name: <input type="text" name="name"><br><br>
+		        Salary: <input type="text" name="salary"><br><br>
+		        <input type="submit" name="action" value="Insert">
+		        <input type="submit" name="action" value="Update">
+		        <input type="submit" name="action" value="Delete">
+		    </form>
+		
+		</body>
+</html>

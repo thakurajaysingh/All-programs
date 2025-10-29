@@ -1,0 +1,8 @@
+package com.infobeans;
+
+public interface RBI {
+
+	
+	  public void cal culculate();
+	  
+}

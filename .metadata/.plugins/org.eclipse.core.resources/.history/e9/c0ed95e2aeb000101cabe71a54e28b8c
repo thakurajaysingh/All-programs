@@ -1,0 +1,12 @@
+package com.infobeans.qualifier;
+
+import org.springframework.stereotype.Component;
+
+@Component
+public class Consumer {
+
+	
+	
+	private VhicleService vhicleservice;
+	
+}

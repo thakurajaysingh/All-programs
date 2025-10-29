@@ -1,0 +1,12 @@
+package com.infobeans.qualifier;
+
+public class BykeService implements VhicleService {
+
+	@Override
+	public void service() {
+		// TODO Auto-generated method stub
+		
+		System.out.println("byke service is going on");
+	}
+
+}

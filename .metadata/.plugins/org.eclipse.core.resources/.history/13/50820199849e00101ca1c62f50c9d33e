@@ -1,0 +1,23 @@
+<html>
+	
+<head>
+	</head>
+	<body>
+		<h1>Welcome in JSP</h1>
+	
+		
+		<%!
+		  int a=10;
+		  int b=20;
+		  String s="deepika";
+		    
+		  public int doSum()
+		  {
+			
+			return a+b;
+		  }
+		 	
+		%>
+		 
+		</body>
+</html>

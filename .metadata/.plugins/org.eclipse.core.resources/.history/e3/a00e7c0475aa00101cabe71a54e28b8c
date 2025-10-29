@@ -1,0 +1,21 @@
+package com.infobeans.SpringDemo;
+
+import org.springframework.context.annotation.Bean;
+
+public class Employee implements Person {
+
+	int id;
+	String name;
+	@Override
+	public void hello() {
+		// TODO Auto-generated method stub
+		
+		System.out.println("this is hello from Employee");
+	}
+
+	@Bean
+	public Employee getEmployee()
+	{
+		return new Employee();
+	}
+}

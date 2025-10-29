@@ -1,0 +1,18 @@
+<html>
+	
+<head>
+	</head>
+	<body>
+		<h1>Welcome in JSP</h1>
+	
+		
+		
+		
+		<%
+		
+		
+		  Random r=new Random();
+		  int n=r.nextInt(10);
+		%>
+		</body>
+</html>

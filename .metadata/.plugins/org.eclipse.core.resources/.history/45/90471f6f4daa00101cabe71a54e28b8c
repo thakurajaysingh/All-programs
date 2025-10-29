@@ -1,0 +1,8 @@
+package com.infobeans.SpringDemo;
+
+public class Student {
+
+	int id;
+	String name;
+	
+}

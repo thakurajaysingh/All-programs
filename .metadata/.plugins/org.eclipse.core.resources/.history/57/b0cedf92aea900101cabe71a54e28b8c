@@ -1,0 +1,5 @@
+package com.infobeans;
+
+public interface RBI {
+
+}

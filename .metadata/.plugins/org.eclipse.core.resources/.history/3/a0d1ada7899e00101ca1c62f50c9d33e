@@ -1,0 +1,16 @@
+<html>
+	
+
+<head>
+	</head>
+	
+	<body>
+		
+		<h1>Welcome in our World</h1>
+		
+		<%
+		
+		  String id=request.getParameter("id");
+		%>
+		</body>
+</html>
